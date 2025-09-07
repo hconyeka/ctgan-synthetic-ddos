@@ -12,9 +12,6 @@ pip install -r requirements.txt
 jupyter notebook             # open notebooks/CTGAN.ipynb
 ```
 
-- Put real CSVs under `data/` (ignored by git).
-- Run **TSTR** (Train on Synthetic, Test on Real) and **augmentation** experiments; report ROC-AUC **and PR-AUC**.
-
 ## Minimal CTGAN
 ```python
 from ctgan import CTGANSynthesizer
